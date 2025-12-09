@@ -1,0 +1,17 @@
+//Lucide React
+import { Loader2Icon } from 'lucide-react'
+//Utils
+import { cn } from '@/lib/utils/tailwind/tailwind.util'
+
+function Spinner({ className, ...props }: React.ComponentProps<'svg'>) {
+  return (
+    <Loader2Icon
+      role='status'
+      aria-label='Loading'
+      className={cn('size-4 animate-spin', className)}
+      {...props}
+    />
+  )
+}
+
+export { Spinner }
